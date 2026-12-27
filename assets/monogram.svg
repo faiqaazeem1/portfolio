@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <title>Faiqa Azeem monogram</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF3E6"/>
+      <stop offset="1" stop-color="#EBD6B7"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="57" fill="url(#bg)" stroke="#5B4333" stroke-width="5"/>
+  <text x="60" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#3B2A1F" letter-spacing="1">FA</text>
+  <path d="M18 84 H44 L50 74 L57 94 L63 80 L67 84 H102" fill="none" stroke="#8A3B1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

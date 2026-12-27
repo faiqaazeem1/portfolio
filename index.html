@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faiqa Azeem | Aspiring Full-Stack Developer</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<div class="intro-screen" aria-hidden="true"><svg viewBox="0 0 200 60" width="200" height="60" class="intro-beat"><path d="M0 34 H62 L74 8 L90 54 L102 34 H200" pathLength="1" fill="none" stroke="#8A3B1E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Faiqa Azeem</span><small>Aspiring Full-Stack Developer</small></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <script src="script.js" defer></script>
+
+  <!-- Module 12: Navigation and Site Utilities -->
+  <header class="site-header">
+    <div class="page-width header-bar">
+      <a class="brand" href="index.html#top" aria-label="Faiqa Azeem, back to the start">
+        <img src="assets/monogram.svg" alt="" width="40" height="40"><span>Faiqa Azeem</span>
+      </a>
+      <nav id="nav" aria-label="Main menu">
+        <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pathway">Career</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#journal">Journal</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p id="not-found" role="alert" hidden>That part of the page was not found. <a href="#home">Go back to the start</a>.</p>
+    <!-- Module 1: Home and Professional Identity -->
+    <section id="home" class="story" aria-label="Home">
+      <div class="stage" data-chapter="0">
+        <div class="chapters">
+      <div class="chapter active">
+        <p class="section-label">A story told by a heartbeat</p>
+        <img class="home-photo" src="assets/faiqa.jpg" alt="Photo of Faiqa Azeem" width="120" height="120">
+        <h1 id="title-home">Faiqa Azeem</h1>
+        <p class="job-title">Aspiring Full-Stack Developer</p>
+        <p class="tagline">I build useful products, from the screen to the database.</p>
+        <p>A Computer Science student from Lahore. I am interested in web development, databases and accessible design, and I want to contribute by building useful, reliable software.</p>
+        <div class="button-group">
+          <a class="button button-primary" href="#projects">View My Projects</a>
+          <a class="button" href="#contact">Contact Me</a>
+          <a class="button" href="documents/Faiqa-Azeem-Resume.pdf" download>Resume (PDF)</a>
+        </div>
+        <p class="home-preview"><span><b>Skills:</b> HTML, CSS, JavaScript, SQL, OOP</span> <span><b>Selected work:</b> <a href="#emergency">Emergency Response System</a></span></p>
+      </div>
+      <div class="chapter">
+        <p class="section-label">About Me</p>
+        <h2>I began with a dream of healing.</h2>
+        <p>I studied FSc Pre-Medical because I wanted to improve people's lives through science.</p>
+        <div class="button-group"><a class="button button-primary" href="#about">Read about me</a></div>
+      </div>
+      <div class="chapter">
+        <p class="section-label">Education</p>
+        <h2>Then I met code.</h2>
+        <p>I saw that one program can help far more people than I could help alone. In 2024 I started BS Computer Science at UMT.</p>
+        <p class="pull-quote">A dream can change its shape. That is growth, not failure.</p>
+        <div class="button-group"><a class="button button-primary" href="#education">See my education</a></div>
+      </div>
+      <div class="chapter">
+        <p class="section-label">Skills</p>
+        <h2>Now I build.</h2>
+        <p>Web pages, databases, object-oriented programs and app screens.</p>
+        <ul class="skill-chips"><li>HTML and CSS</li><li>JavaScript</li><li>SQL databases</li><li>Object-oriented design</li><li>React (learning)</li><li>Node.js (planned)</li></ul>
+        <div class="button-group"><a class="button button-primary" href="#skills">See my skills</a></div>
+      </div>
+      <div class="chapter">
+        <p class="section-label">Projects</p>
+        <h2>Where heart meets code.</h2>
+        <p>My Emergency Response System creates the patient slip first, then alerts the nearest hospital. My Bab ul Jannah app helps with daily dhikr.</p>
+        <div class="button-group"><a class="button button-primary" href="#projects">See my projects</a></div>
+      </div>
+      <div class="chapter">
+        <p class="section-label">Career Pathway</p>
+        <h2>Front end and back end, together.</h2>
+        <p>My chosen path is the full-stack developer: someone who builds the page and also everything behind it, with the user in mind.</p>
+        <div class="button-group"><a class="button button-primary" href="#pathway">See my career pathway</a></div>
+      </div>
+      <div class="chapter">
+        <p class="section-label">Career Roadmap</p>
+        <h2>What comes next.</h2>
+        <p>Three steps. First, help grow my father's company, Firmo Kitchens. Next, apply to NetSol and gain real experience. Then build and run my own company.</p>
+        <div class="button-group"><a class="button button-primary" href="#roadmap">See my roadmap</a></div>
+      </div>
+        </div>
+        <svg class="beat-band" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+          <path id="beat" class="beat" pathLength="1" d="M0 60 H90 l9 -45 l14 95 l11 -50 H150 H240 l9 -45 l14 95 l11 -50 H300 H390 l9 -45 l14 95 l11 -50 H450 H540 l9 -45 l14 95 l11 -50 H600 H690 l9 -45 l14 95 l11 -50 H750 H840 l9 -45 l14 95 l11 -50 H900 H1000"/>
+          <path class="beat-ghost" pathLength="1" d="M0 60 H90 l9 -45 l14 95 l11 -50 H150 H240 l9 -45 l14 95 l11 -50 H300 H390 l9 -45 l14 95 l11 -50 H450 H540 l9 -45 l14 95 l11 -50 H600 H690 l9 -45 l14 95 l11 -50 H750 H840 l9 -45 l14 95 l11 -50 H900 H1000"/>
+        </svg>
+        <div class="story-controls">
+          <button type="button" class="scroll-down-button" id="scroll-down-button">Scroll down &darr;</button>
+          <div class="chapter-dots">
+        <button type="button" aria-label="Go to chapter: Hello"></button>
+        <button type="button" aria-label="Go to chapter: About Me"></button>
+        <button type="button" aria-label="Go to chapter: Education"></button>
+        <button type="button" aria-label="Go to chapter: Skills"></button>
+        <button type="button" aria-label="Go to chapter: Projects"></button>
+        <button type="button" aria-label="Go to chapter: Career"></button>
+        <button type="button" aria-label="Go to chapter: Next"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 2: About Me -->
+    <section id="about" class="section" aria-labelledby="title-about">
+      <div class="page-width">
+        <p class="module-label">Module 2</p>
+        <h2 id="title-about">About Me</h2>
+        <div class="about-intro">
+          <figure class="portrait-frame"><img class="portrait" src="assets/faiqa.jpg" alt="Photo of Faiqa Azeem" width="168" height="210"><figcaption>Faiqa Azeem</figcaption></figure>
+          <p>I am in my third year of BS Computer Science at the University of Management and Technology (UMT), Lahore. Before that I studied FSc Pre-Medical, because I wanted to improve people&#x27;s lives through science. During those years I saw that technology can help far more people than I could help alone, so I moved to computer science.</p>
+        </div>
+        <div class="two-columns">
+          <div>
+            <h3>My strengths</h3>
+            <ol class="strengths-list"><li><b>I explain things clearly.</b> As a Teaching Assistant for ICT at UMT (October 2024 to August 2025) I helped students understand their lab work in simple words.</li><li><b>I can lead a team.</b> As Trip Director for the NGO Door of Awareness in May 2025, I planned the trip and coordinated the team.</li><li><b>I learn fast.</b> I moved from pre-medical to computing and completed several internships while studying.</li></ol>
+          </div>
+          <div>
+            <h3>Interests and areas of curiosity</h3>
+            <ul class="tag-list"><li>Web development</li><li>Databases</li><li>Mobile app design</li><li>Accessible design</li><li>Software testing</li></ul>
+            <h3>Professional values</h3>
+            <ul class="plain-list"><li><b>Accessibility.</b> A page should work for everyone, on every screen.</li><li><b>Honesty.</b> I show real work and say clearly what I am still learning.</li><li><b>Reliability.</b> A feature is finished only when it works every time.</li><li><b>Continuous learning.</b> I keep a learning journal and plan my next skills.</li></ul>
+          </div>
+        </div>
+        <div class="two-columns">
+          <div><h3>Why I chose this field</h3><p>I want to become a full-stack developer because I enjoy seeing a feature work all the way through: the page a person clicks, the rules behind it and the data it saves. Full-stack work lets me understand and build the whole system, not only one part of it.</p></div>
+          <div><h3>My experience, honestly</h3><p>I do not have full-time work experience yet. My experience comes from coursework, a six-week front-end internship at iTitans, a completed internship at Allied Axis, two remote internships with Big Brains, teaching assistance at UMT, and the five projects on this website.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 3: Career Pathway -->
+    <section id="pathway" class="section" aria-labelledby="title-pathway">
+      <div class="page-width">
+        <p class="module-label">Module 3</p>
+        <h2 id="title-pathway">Career Pathway</h2>
+        <p class="pathway-statement">Full-Stack Developer</p>
+        <p class="intro-text">A full-stack developer builds both sides of a web application. The front end is the part people see and click in the browser. The back end is the server and database that store data and apply the rules. A full-stack developer makes these two parts work together so a person can finish a real task, like booking a vehicle or sending an emergency alert.</p>
+        <div class="two-columns-wide">
+          <div>
+            <h3>What a full-stack developer does</h3>
+            <ol class="duty-chain"><li>Build responsive pages with HTML, CSS and JavaScript</li><li>Design databases and write SQL queries</li><li>Build APIs that connect the page to the data</li><li>Check user input and handle errors safely</li><li>Test the work, fix bugs and write documentation</li></ol>
+            <h3>Why I chose it</h3>
+            <ul class="reason-cards"><li>All my projects are complete applications with users, rules and data, so this path matches the work I already enjoy.</li><li>I like following a feature from the button on the screen down to the row in the database.</li><li>My family runs a business, Firmo Kitchens, and full-stack skills will let me build useful systems for it.</li></ul>
+          </div>
+          <div>
+            <h3>Tools and technologies</h3>
+            <ul class="tag-list tool-wave"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Node.js and Express</li><li>SQL databases</li><li>Git and GitHub</li><li>VS Code</li></ul>
+            <h3>Foundations</h3>
+            <ul class="tag-list tool-wave"><li>Programming logic</li><li>Object-oriented programming</li><li>Data structures</li><li>Database design</li><li>How the web works (HTTP, browser, server)</li></ul>
+            <h3>Industries and problems I like</h3>
+            <ul class="star-list"><li>Business software for growing companies</li><li>Education technology</li><li>Health and emergency services</li><li>Apps that help people build good daily habits</li></ul>
+          </div>
+        </div>
+        <div>
+          <h3>Target opportunity</h3>
+          <p>A full-stack or front-end developer internship from mid 2027. NetSol Technologies in Lahore is the first company I plan to apply to. After my internship and degree, I want to work as a full-stack developer, build software for Firmo Kitchens, and one day start my own software company.</p>
+          <h3>My abilities compared with what the role needs</h3>
+          <ul class="ability-list">
+            <li class="ability-box"><h4>HTML and CSS, responsive pages</h4><p>I can do this. Used in my internship and on this site.</p><p class="role-needs">Role needs: <b class="level-strong">Strong</b></p></li>
+            <li class="ability-box"><h4>JavaScript</h4><p>I am practising it in my Web Technologies course and in my projects.</p><p class="role-needs">Role needs: <b class="level-strong">Strong</b></p></li>
+            <li class="ability-box"><h4>React</h4><p>I only know the basics.</p><p class="role-needs">Role needs: <b class="level-good">Good</b></p></li>
+            <li class="ability-box"><h4>SQL and database design</h4><p>Practised in my Database course and the Emergency project.</p><p class="role-needs">Role needs: <b class="level-good">Good</b></p></li>
+            <li class="ability-box"><h4>Node.js and APIs</h4><p>Not yet. This is my biggest gap.</p><p class="role-needs">Role needs: <b class="level-good">Good</b></p></li>
+            <li class="ability-box"><h4>Git and GitHub</h4><p>I am learning it now.</p><p class="role-needs">Role needs: <b class="level-good">Good</b></p></li>
+            <li class="ability-box"><h4>Testing</h4><p>I only test by hand.</p><p class="role-needs">Role needs: <b class="level-basic">Basic</b></p></li>
+          </ul>
+          <h3>Where I read about this career</h3>
+          <ul><li><a href="https://roadmap.sh/full-stack" target="_blank" rel="noopener">roadmap.sh: Full Stack Developer roadmap<span class="visually-hidden"> (opens in a new tab)</span></a></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 4: Skills and Competencies -->
+    <section id="skills" class="section" aria-labelledby="title-skills">
+      <div class="page-width">
+        <p class="module-label">Module 4</p>
+        <h2 id="title-skills">Skills and Competencies</h2>
+        <p class="intro-text">The darker the skill, the more I have used it. These are honest levels, not percentages. Click a skill to read what I can really do and where the evidence is.</p>
+        <ul class="legend"><li class="basic">Foundational understanding</li><li class="course">Practised in coursework</li><li class="applied">Applied in a project</li></ul>
+
+        <div class="skill-group">
+          <h3>Front end</h3>
+          <div class="skill-list">
+            <details class="skill applied"><summary>HTML5</summary>
+              <p>I write semantic pages. I used HTML in my iTitans internship and for this portfolio. Evidence: <a href="#babuljannah">Bab ul Jannah case study</a>, <a href="#contact">Contact form</a>.</p></details>
+            <details class="skill applied"><summary>CSS3 and responsive layout</summary>
+              <p>I use Flexbox, Grid and media queries. This site works at 360, 768 and 1280 pixels. Evidence: <a href="style.css">Style sheet</a>.</p></details>
+            <details class="skill applied"><summary>Bootstrap</summary>
+              <p>I built responsive perfume and product pages with Bootstrap at iTitans. Evidence: <a href="#education">Experience</a>.</p></details>
+            <details class="skill course"><summary>JavaScript</summary>
+              <p>I use DOM methods, events, classes, promises and async/await. I used JavaScript in four of my five projects. Evidence: <a href="#babuljannah">Bab ul Jannah case study</a>, <a href="#journal">Learning journal</a>.</p></details>
+            <details class="skill basic"><summary>Tailwind CSS</summary>
+              <p>I learned the basics in a course with Axiolink Systems and practised them at Allied Axis. Evidence: <a href="#education">Certificates</a>.</p></details>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Back end and data</h3>
+          <div class="skill-list">
+            <details class="skill applied"><summary>SQL and database design</summary>
+              <p>I designed the tables and the search query for the Emergency Response System. Evidence: <a href="#emergency">Emergency case study</a>.</p></details>
+            <details class="skill applied"><summary>Object-oriented programming</summary>
+              <p>I used classes and inheritance in the Learning Management and Vehicle Rental systems. Evidence: <a href="#lms">LMS case study</a>.</p></details>
+            <details class="skill course"><summary>Data structures</summary>
+              <p>I studied lists, stacks, queues and maps, and used them in Bab ul Jannah. Evidence: <a href="#babuljannah">Bab ul Jannah case study</a>.</p></details>
+            <details class="skill course"><summary>C++</summary>
+              <p>My first programming language, used in Programming Fundamentals. Evidence: <a href="#rental">Rental case study</a>.</p></details>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools and quality</h3>
+          <div class="skill-list">
+            <details class="skill applied"><summary>VS Code</summary>
+              <p>I write and test all my code in VS Code.</p></details>
+            <details class="skill course"><summary>Accessibility basics</summary>
+              <p>I use labels, alt text, focus outlines and checked colour contrast on this site. Evidence: <a href="#journal">Journal entry</a>.</p></details>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Professional</h3>
+          <div class="skill-list">
+            <details class="skill applied"><summary>Teamwork and leadership</summary>
+              <p>Trip Director at Door of Awareness and Teaching Assistant at UMT. Evidence: <a href="#about">About me</a>.</p></details>
+            <details class="skill course"><summary>Clear communication</summary>
+              <p>Completed Business Communication and AI for Professionals (LUMSx, November 2025). Evidence: <a href="#education">Certificates</a>.</p></details>
+            <details class="skill applied"><summary>Content writing and SEO basics</summary>
+              <p>Wrote content and did keyword research in my Allied Axis internship. SEO helps websites get found. Evidence: <a href="#education">Experience</a>.</p></details>
+          </div>
+        </div>
+        <h3>Skills I am learning now</h3>
+        <ul class="course-boxes small-boxes"><li><b>React</b></li><li><b>Git and GitHub</b></li></ul>
+        <h3>Planned next</h3>
+        <ul class="course-boxes small-boxes planned-boxes"><li><b>Node.js and Express</b></li><li><b>REST APIs</b></li><li><b>Automated testing</b></li></ul>
+        <h3>Priority skill gaps</h3>
+        <ul class="plain-list"><li><b>Back end and APIs.</b> I have not built a back end yet. My projects keep data in the browser. The Emergency case study shows my database design (tables and SQL query). Learning Node.js, Express and a real database is stage 2 of my roadmap.</li><li><b>Git history.</b> I need a repository with regular, meaningful commits.</li><li><b>Automated testing.</b> I test by hand now. Automated tests catch mistakes faster.</li></ul>
+      </div>
+    </section>
+
+    <!-- Module 5: Education and Learning Achievements -->
+    <section id="education" class="section" aria-labelledby="title-education">
+      <div class="page-width">
+        <p class="module-label">Module 5</p>
+        <h2 id="title-education">Education and Learning Achievements</h2>
+        <div class="degree-list">
+          <div class="degree-box"><p class="degree-score">3.7 CGPA</p><p class="pathway-statement">BS Computer Science</p><p>University of Management and Technology (UMT), Lahore<br>February 2024 to April 2028<br>Result up to the 6th semester. Expected graduation: April 2028.</p></div>
+          <div class="degree-box"><p class="degree-score">90%</p><p class="pathway-statement">FSc Pre-Medical</p><p>Punjab Group of Colleges<br>2021 to 2023</p></div>
+          <div class="degree-box"><p class="degree-score">95%</p><p class="pathway-statement">Matric</p><p>Ivars High School</p></div>
+        </div>
+
+        <h3>Relevant courses and how they connect to my career</h3>
+        <ul class="course-flip"><li tabindex="0"><span class="flip-front"><b>Programming Fundamentals</b><small>Hover or tap to see the link</small></span><span class="flip-back">My first language (C++) and problem solving. It led to the Vehicle Rental System.</span></li><li tabindex="0"><span class="flip-front"><b>Object-Oriented Programming</b><small>Hover or tap to see the link</small></span><span class="flip-back">Classes and good design. It led to the Learning Management System.</span></li><li tabindex="0"><span class="flip-front"><b>Data Structures</b><small>Hover or tap to see the link</small></span><span class="flip-back">Organising data well. It led to my Bab ul Jannah app.</span></li><li tabindex="0"><span class="flip-front"><b>Database Systems</b><small>Hover or tap to see the link</small></span><span class="flip-back">Tables, keys and queries. It led to the Emergency Response System.</span></li><li tabindex="0"><span class="flip-front"><b>Software Engineering</b><small>Hover or tap to see the link</small></span><span class="flip-back">Planning and designing screens. I designed the Bab ul Jannah pages here.</span></li><li tabindex="0"><span class="flip-front"><b>Web Technologies</b><small>Hover or tap to see the link</small></span><span class="flip-back">HTML, CSS and JavaScript. This portfolio is its project.</span></li></ul>
+
+        <h3>Academic activities</h3>
+        <ul class="activity-chips"><li>Member of ACM, UMT chapter</li><li>Member of the Inter AI Club</li><li>Took part in Techverse 2025</li><li>Member of the UMT Justice Alliance Society</li></ul>
+
+        <h3>Certificates</h3>
+        <div class="certificates"><figure class="certificate"><a href="assets/certs/ititans.jpg" target="_blank" rel="noopener"><img src="assets/certs/ititans.jpg" alt="Internship experience letter from iTitans for Faiqa Azeem, six weeks of front-end development, August to September 2024" width="685" height="880" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Front-End Development Internship (experience letter)</b>, iTitans (16 August to 27 September 2024)</figcaption></figure><figure class="certificate"><a href="assets/certs/allied-axis.jpg" target="_blank" rel="noopener"><img src="assets/certs/allied-axis.jpg" alt="Allied Axis certificate of internship completion for Faiqa Azeem, Social and Digital Marketing, issued 10 December 2026" width="1200" height="849" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Digital Marketing Internship certificate</b>, Allied Axis, Dubai, UAE (issued 10 December 2026)</figcaption></figure><figure class="certificate"><a href="assets/certs/lumsx.jpg" target="_blank" rel="noopener"><img src="assets/certs/lumsx.jpg" alt="LUMSx certificate of completion for Faiqa Azeem, Business Communication and AI for Professionals, 28 November 2025" width="720" height="508" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Business Communication and AI for Professionals</b>, LUMSx with Roshan Kal Academy and ilmX (28 November 2025) · Certificate ID 96acb997012948408dc4d7884bed6609</figcaption></figure><figure class="certificate"><a href="assets/certs/react-tailwind.jpg" target="_blank" rel="noopener"><img src="assets/certs/react-tailwind.jpg" alt="Axiolink Systems certificate of completion for Faiqa Azeem, bootcamp on Front-End Development with React and Tailwind, 11 October 2025" width="704" height="509" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Front-End Development with React and Tailwind</b>, Axiolink Systems (Pvt) Ltd (11 October 2025)</figcaption></figure><figure class="certificate"><a href="assets/certs/prompt-engineering.jpg" target="_blank" rel="noopener"><img src="assets/certs/prompt-engineering.jpg" alt="Axiolink Systems certificate of completion for Faiqa Azeem, Essentials of Prompt Engineering Crash Course, 11 October 2025" width="704" height="508" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Essentials of Prompt Engineering Crash Course</b>, Axiolink Systems (Pvt) Ltd (11 October 2025)</figcaption></figure><figure class="certificate"><a href="assets/certs/accelerating-learning.jpg" target="_blank" rel="noopener"><img src="assets/certs/accelerating-learning.jpg" alt="UMT Office of Participant Success certificate of participation for Faiqa Azeem, workshop Accelerating Learning Skills: Boost Your GPA, 9 April 2026" width="720" height="556" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Accelerating Learning Skills Workshop</b>, UMT Office of Participant Success (9 April 2026)</figcaption></figure><figure class="certificate"><a href="assets/certs/vip-police.jpg" target="_blank" rel="noopener"><img src="assets/certs/vip-police.jpg" alt="Punjab Police certificate of participation for Faiqa Azeem, Volunteers in Police Internship, VIP Batch 21" width="720" height="507" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Volunteers in Police Internship, VIP Batch 21</b>, Punjab Police (Two-week program)</figcaption></figure><figure class="certificate"><a href="assets/certs/techverse.jpg" target="_blank" rel="noopener"><img src="assets/certs/techverse.jpg" alt="UMT Office of Participant Affairs certificate of participation in TechVerse 2025, the inter-university technology festival" width="720" height="509" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>Techverse 2025, certificate of participation</b>, UMT (2025)</figcaption></figure><figure class="certificate"><a href="assets/certs/english-immersion.jpg" target="_blank" rel="noopener"><img src="assets/certs/english-immersion.jpg" alt="UMT Connected certificate of achievement for Faiqa Azeem, English Immersion SD-100 course, 25 February 2026" width="704" height="531" loading="lazy"><span class="view-badge" aria-hidden="true">View full certificate &#8599;</span><span class="visually-hidden"> (opens the full certificate in a new tab)</span></a><figcaption><b>English Immersion (SD-100) course, certificate of achievement</b>, UMT Connected (UMT-accredited course) (25 February 2026)</figcaption></figure></div>
+        
+
+        <h3>Training, internships and what I learned</h3>
+        <ol class="timeline">
+          <li><span class="timeline-dot"></span><p class="date-label">Feb 2024</p><h4>Started BS Computer Science at UMT</h4><p>I changed from pre-medical to computing. <b>What I learned:</b> I learned that I enjoy solving problems with code.</p></li>
+          <li><span class="timeline-dot"></span><p class="date-label">Aug to Sep 2024</p><h4>Front-end internship, iTitans</h4><p>Six weeks. HTML, CSS and Bootstrap. I built perfume and product selling pages. iTitans has branches in Lahore and Florida. <b>What I learned:</b> I learned how one page must adapt from a phone to a desktop.</p></li>
+          <li><span class="timeline-dot"></span><p class="date-label">Oct 2024 to Aug 2025</p><h4>Teaching Assistant for ICT, UMT</h4><p>I helped students with labs and course work. <b>What I learned:</b> I learned to explain technical ideas in simple words.</p></li>
+          <li><span class="timeline-dot"></span><p class="date-label">May 2025</p><h4>Trip Director, Door of Awareness (NGO)</h4><p>I planned the trip and led the team. <b>What I learned:</b> I learned to plan, divide work and take responsibility.</p></li>
+          <li><span class="timeline-dot"></span><p class="date-label">Jul 2026 onwards</p><h4>AI/ML and Software Quality internships, Big Brains</h4><p>Remote internships, still running. <b>What I learned:</b> I am learning how software is checked before release.</p></li>
+          <li><span class="timeline-dot"></span><p class="date-label">Sep to Dec 2026</p><h4>Digital Marketing Intern, Allied Axis</h4><p>A Dubai, UAE-based company. Completed, with a certificate. Content writing, keyword research, and React and Tailwind basics. <b>What I learned:</b> I learned how websites are found online, and the basics of React and Tailwind.</p></li>
+          <li><span class="timeline-dot"></span><p class="date-label">Dec 2026 onwards</p><h4>Digital work for Firmo Kitchens</h4><p>Our family business. I am setting up its online presence and a client feedback process. <b>What I learned:</b> I am using my skills on a real business, not only on class work.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Module 6: Project Gallery -->
+    <section id="projects" class="section dark-section" aria-labelledby="title-projects">
+      <div class="page-width">
+        <p class="module-label">Module 6</p>
+        <h2 id="title-projects">Project Gallery</h2>
+        <p class="intro-text">Five projects. Filter them, then open a case study.</p>
+        <div class="filters">
+          <button type="button" aria-pressed="true" data-category="All">All</button>
+          <button type="button" aria-pressed="false" data-category="Data structures">Data structures</button><button type="button" aria-pressed="false" data-category="Database">Database</button><button type="button" aria-pressed="false" data-category="OOP">OOP</button><button type="button" aria-pressed="false" data-category="Fundamentals">Fundamentals</button><button type="button" aria-pressed="false" data-category="Mobile app">Mobile app</button>
+          <label class="visually-hidden" for="tech-filter">Technology</label>
+          <select id="tech-filter"><option value="Any">Any technology</option><option>C++</option><option>Data structures</option><option>Database design</option><option>JavaScript</option><option>Mobile app design</option><option>OOP</option><option>SQL</option><option>UI design</option><option>localStorage</option></select>
+          <button type="button" id="reset-filters">Reset filters</button>
+        </div>
+        <p id="project-count" class="muted-text small-text" role="status"></p>
+        <div class="project-grid">
+          <article class="project-card project" data-category="Data structures" data-tech="JavaScript,Data structures,UI design,localStorage">
+            <div class="cover cover-babuljannah">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Data structures</span>
+              <img class="cover-shot" src="assets/shots/babuljannah.jpg" alt="Namaz screen of the Bab ul Jannah app with three of the five prayers ticked" width="1100" height="620" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p><span class="project-status">Completed</span> Data structures</p>
+              <h3>Bab ul Jannah</h3>
+              <p>A calm Islamic app with a tasbeeh counter, the sunnah prayers of each namaz, zikr reminders and a daily Islamic reminder.</p>
+              <ul class="tag-list"><li>JavaScript</li><li>Data structures</li><li>UI design</li><li>localStorage</li></ul>
+              <div class="button-group">
+                <a class="button button-primary small-text" href="#babuljannah">Read case study</a>
+                <a class="button small-text" href="#babuljannah-video">Watch demo video</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project" data-category="Database" data-tech="JavaScript,SQL,Database design">
+            <div class="cover cover-emergency">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Database</span>
+              <img class="cover-shot" src="assets/shots/emergency.jpg" alt="Screenshot of the Emergency Response project showing the emergency type, location and doctor availability" width="1100" height="620" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p><span class="project-status">Completed</span> Database</p>
+              <h3>Emergency Response System</h3>
+              <p>Creates the patient slip first, then finds the nearest hospital with a free doctor of the right specialty and alerts it.</p>
+              <ul class="tag-list"><li>JavaScript</li><li>SQL</li><li>Database design</li></ul>
+              <div class="button-group">
+                <a class="button button-primary small-text" href="#emergency">Read case study</a>
+                <a class="button small-text" href="#emergency-video">Watch demo video</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project" data-category="OOP" data-tech="JavaScript,OOP">
+            <div class="cover cover-lms">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">OOP</span>
+              <img class="cover-shot" src="assets/shots/lms.jpg" alt="Screenshot of the Learning Management project showing students, courses and assignments" width="1100" height="620" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p><span class="project-status">Completed</span> OOP</p>
+              <h3>Learning Management System</h3>
+              <p>Students join courses, teachers post assignments and grade them. Every rule lives inside a class.</p>
+              <ul class="tag-list"><li>JavaScript</li><li>OOP</li></ul>
+              <div class="button-group">
+                <a class="button button-primary small-text" href="#lms">Read case study</a>
+                <a class="button small-text" href="#lms-video">Watch demo video</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project" data-category="Fundamentals" data-tech="C++,JavaScript,OOP">
+            <div class="cover cover-rental">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Fundamentals</span>
+              <img class="cover-shot" src="assets/shots/rental.jpg" alt="Screenshot of the Vehicle Rental project showing vehicles, dates and the price" width="1100" height="620" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p><span class="project-status">Completed</span> Fundamentals</p>
+              <h3>Vehicle Rental System</h3>
+              <p>Rent cars, bikes and vans with date checks, automatic prices and a discount for long rentals.</p>
+              <ul class="tag-list"><li>C++</li><li>JavaScript</li><li>OOP</li></ul>
+              <div class="button-group">
+                <a class="button button-primary small-text" href="#rental">Read case study</a>
+                <a class="button small-text" href="#rental-video">Watch demo video</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card project" data-category="Mobile app" data-tech="Mobile app design,UI design,Database design">
+            <div class="cover cover-hopehelpers">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Mobile app</span>
+              <img class="cover-shot" src="assets/shots/hopehelpers.jpg" alt="Three phone screens of the Hope Helpers app: Home, Ask for help and Volunteer" width="1100" height="620" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p><span class="project-status">Completed</span> Mobile app</p>
+              <h3>Hope Helpers</h3>
+              <p>A mobile app for an NGO where people can ask for help, volunteers can offer it, and the NGO can see every request in one place.</p>
+              <ul class="tag-list"><li>Mobile app design</li><li>UI design</li><li>Database design</li></ul>
+              <div class="button-group">
+                <a class="button button-primary small-text" href="#hopehelpers">Read case study</a>
+                <a class="button small-text" href="#hopehelpers-video">See the screens</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p id="no-projects" hidden>No project matches these filters. Press "Reset filters" to see all projects.</p>
+      </div>
+    </section>
+
+    <!-- Module 7: Project Case Studies -->
+      <article class="case-study section case-study-page" id="babuljannah" aria-labelledby="title-babuljannah">
+      <div class="page-width">
+        <a class="back-link" href="#projects">&larr; Back to all projects</a>
+        <p class="module-label">Module 7</p>
+        <h2 id="title-babuljannah">Bab ul Jannah</h2>
+        <p class="intro-text">Islamic companion app. A calm Islamic app with a tasbeeh counter, the sunnah prayers of each namaz, zikr reminders and a daily Islamic reminder.</p>
+        <div class="cover cover-babuljannah cover-large">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Data structures</span>
+              <img class="cover-shot" src="assets/shots/babuljannah.jpg" alt="Namaz screen of the Bab ul Jannah app with three of the five prayers ticked" width="1100" height="620" loading="lazy">
+            </div>
+        <p class="note-box">My own idea from my Data Structures course. In Software Engineering I designed its pages. This web version was rebuilt in December 2026 so it can run on this site.</p>
+        <div class="case-parts">
+
+          <section class="case-part"><h3>Project overview</h3><div><p>Bab ul Jannah means &quot;the gate of Paradise&quot;. It is a mobile-style app that keeps small daily acts of worship in one calm place: a tasbeeh counter, the sunnah and fard rak&#x27;ahs of every namaz, zikr reminders and an Islamic reminder for each day.</p></div></section>
+
+          <section class="case-part"><h3>Problem statement</h3><div><p>Many people want to keep up daily dhikr and sunnah prayers, but they use separate apps for counting, reminders and learning, or they simply forget. Switching between apps makes a good habit harder to keep.</p></div></section>
+
+          <section class="case-part"><h3>Intended users</h3><div><p>Muslim students and families who want one simple app on their phone for daily dhikr, prayer and reminders.</p></div></section>
+
+          <section class="case-part"><h3>Objectives and scope</h3><div><ul><li>Count tasbeeh with one large, easy button</li><li>Show the sunnah and fard rak&#x27;ahs of each prayer, and let the user tick what they prayed</li><li>Let the user set zikr reminders at a chosen time</li><li>Show a new Islamic reminder every day</li><li>Keep the user&#x27;s progress after the page is closed</li></ul></div></section>
+
+          <section class="case-part"><h3>Technologies, tools and methods</h3><div><p>JavaScript, HTML and CSS. Data structures: an array for the dhikr list, an object (key and value) for prayers marked as done, and a queue for reminders, ordered by time. The browser&#x27;s localStorage saves progress.</p></div></section>
+
+          <section class="case-part"><h3>Design and implementation approach</h3><div><p>I first listed the data the app needs: dhikr phrases, prayers, reminders and the user&#x27;s progress. I chose a data structure for each one. Then I designed four screens (Home, Tasbeeh, Namaz, Reminders) with the same colours, button sizes and spacing, and connected them with a bottom menu like a real phone app.</p></div></section>
+
+          <section class="case-part"><h3>Important features</h3><div><ul><li>Glowing gate home screen with the reminder of the day</li><li>Tasbeeh counter with targets of 33, 99 or 100 and a message when a round is complete</li><li>Sunnah and fard rak&#x27;ahs for all five prayers, with a checklist for today</li><li>Zikr reminders: choose a dhikr and a time, see them in time order, delete them</li><li>Progress is saved in the browser</li></ul></div></section>
+
+          <section class="case-part" id="babuljannah-video"><h3>Screenshot and demo video</h3><div><video controls playsinline preload="metadata" poster="assets/shots/babuljannah.jpg" width="1100" height="700">
+              <source src="assets/videos/babuljannah.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+            <p class="small-text">Demo video of the Bab ul Jannah. Press play. The words at the bottom of the video describe each step. <a href="assets/videos/babuljannah.mp4">Open the video in its own tab</a>.</p></div></section>
+
+          <section class="case-part"><h3>Challenges and solutions</h3><div><ul><li><b>Problem:</b> Reminders were shown in the order I added them, not by time. <b>What I did:</b> I keep the reminders as a queue sorted by time, so the next reminder is always at the front.</li><li><b>Problem:</b> The counter reset to zero when the page was refreshed. <b>What I did:</b> I save the count in localStorage after every tap and read it back when the app opens. I put this inside try and catch, because some browsers block storage.</li></ul></div></section>
+
+          <section class="case-part"><h3>Testing and evaluation</h3><div><p>I tapped the counter past each target, changed the dhikr in the middle of a round, ticked and unticked prayers, refreshed the page to check that progress stayed, added a reminder with no time (it shows an error), added the same reminder twice (it is blocked) and checked the screens at phone and desktop sizes.</p></div></section>
+
+          <section class="case-part"><h3>Results and known limitations</h3><div><p>All four screens work in the app and progress stays after a refresh. Limits: reminders only appear while the app is open (there are no phone notifications), and the data stays on one device only.</p></div></section>
+
+          <section class="case-part"><h3>Lessons learned and future improvements</h3><div><p>Choosing the data structure first made the code much simpler. Next I want to build it as a full-stack app with user accounts, so progress is saved on a server and reminders can arrive as real notifications.</p></div></section>
+
+          <section class="case-part"><h3>Source code and supporting material</h3><div><p>Supporting artifacts: the screenshot and demo video in part 8. Where the idea came from: My own idea. It is not based on a tutorial.</p></div></section>
+        </div>
+      </div>
+      </article>
+      <article class="case-study section case-study-page" id="emergency" aria-labelledby="title-emergency">
+      <div class="page-width">
+        <a class="back-link" href="#projects">&larr; Back to all projects</a>
+        <p class="module-label">Module 7</p>
+        <h2 id="title-emergency">Emergency Response System</h2>
+        <p class="intro-text">Database project. Creates the patient slip first, then finds the nearest hospital with a free doctor of the right specialty and alerts it.</p>
+        <div class="cover cover-emergency cover-large">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Database</span>
+              <img class="cover-shot" src="assets/shots/emergency.jpg" alt="Screenshot of the Emergency Response project showing the emergency type, location and doctor availability" width="1100" height="620" loading="lazy">
+            </div>
+        <p class="note-box">An idea from my Database Systems course. The original course files are no longer available, so I rebuilt it as a small web app in December 2026.</p>
+        <div class="case-parts">
+
+          <section class="case-part"><h3>Project overview</h3><div><p>A system for an emergency call. It records the case on a slip first. Then it searches the hospital data for the nearest hospital that has a free doctor of the right specialty, alerts the three nearest hospitals and shows how long the doctor will take to arrive.</p></div></section>
+
+          <section class="case-part"><h3>Problem statement</h3><div><p>In an emergency, people lose time calling hospitals one by one, and some hospitals ask for paperwork before they help. Every minute spent on calls and forms is a minute the patient does not have.</p></div></section>
+
+          <section class="case-part"><h3>Intended users</h3><div><p>Emergency call operators, ambulance teams and hospital reception staff.</p></div></section>
+
+          <section class="case-part"><h3>Objectives and scope</h3><div><ul><li>Create the patient slip immediately, so paperwork never blocks help</li><li>Find only hospitals with a free doctor of the needed specialty</li><li>Rank them by distance</li><li>Alert several hospitals at the same time</li><li>Let hospitals change doctor availability</li></ul></div></section>
+
+          <section class="case-part"><h3>Technologies, tools and methods</h3><div><p>JavaScript for the app. Relational database design with four tables: hospitals, doctors, patient slips and alerts. The Haversine formula for distance.</p></div></section>
+
+          <section class="case-part"><h3>Design and implementation approach</h3><div><p>I designed four tables and wrote the search as a SQL query that joins doctors to hospitals, keeps only free doctors of the right specialty and sorts by distance. In the app the tables are JavaScript arrays, so it runs in the browser without a server.</p><p><b>Database and architecture evidence (my back-end and database work).</b></p>
+<figure><img src="assets/emergency-database.png" width="970" height="524" loading="lazy" alt="Database diagram with four tables: hospitals, doctors, slips and alerts, and the one-to-many links between them"><figcaption>The database diagram: four tables and how they connect.</figcaption></figure>
+<p>This is the search query, written the way it would run in a real SQL database:</p>
+<pre tabindex="0">INSERT INTO slips (type, area) VALUES (:type, :area);   -- step 1, always first
+
+SELECT h.name, d.name, distance(h.area, :area) AS km
+FROM doctors d JOIN hospitals h ON h.id = d.hospital_id
+WHERE d.available = 1 AND d.specialty = :needed
+ORDER BY km LIMIT 3;</pre>
+<figure><img src="assets/architecture.png" width="970" height="363" loading="lazy" alt="Architecture diagram: the browser is built; the Node.js and Express API and the SQL database are planned"><figcaption>The architecture: what is built today and what I will add in roadmap stage 2.</figcaption></figure>
+<p>I have not connected this project to a real server yet.</p></div></section>
+
+          <section class="case-part"><h3>Important features</h3><div><ul><li>Slip created before any search</li><li>Specialty matching (a heart attack needs a cardiologist)</li><li>Distance in kilometres and an estimated travel time</li><li>Alerts for the three nearest hospitals</li><li>Buttons to mark doctors free or busy</li><li>A clear message when no doctor is free</li></ul></div></section>
+
+          <section class="case-part" id="emergency-video"><h3>Screenshot and demo video</h3><div><video controls playsinline preload="metadata" poster="assets/shots/emergency.jpg" width="1100" height="700">
+              <source src="assets/videos/emergency.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+            <p class="small-text">Demo video of the Emergency Response System. Press play. The words at the bottom of the video describe each step. <a href="assets/videos/emergency.mp4">Open the video in its own tab</a>.</p></div></section>
+
+          <section class="case-part"><h3>Challenges and solutions</h3><div><ul><li><b>Problem:</b> Making sure the slip never delays the alert. <b>What I did:</b> Slip creation is the first step and does not depend on the search, so even a failed search keeps the case.</li><li><b>Problem:</b> Measuring distance between two places on a map. <b>What I did:</b> I used the Haversine formula, which gives the straight-line distance from latitude and longitude.</li></ul></div></section>
+
+          <section class="case-part"><h3>Testing and evaluation</h3><div><p>I tried every emergency type from every area, made all doctors of one specialty busy to check the empty message, and checked that the nearest free hospital is always first.</p></div></section>
+
+          <section class="case-part"><h3>Results and known limitations</h3><div><p>The app gives a ranked list and alert log for every case I tried. Limits: the hospitals are sample data, distances are straight lines and not roads, and nothing is saved after the page closes.</p></div></section>
+
+          <section class="case-part"><h3>Lessons learned and future improvements</h3><div><p>In emergency software the order of steps matters a lot. Next I want a real database with an API, road distances and a login for hospitals.</p></div></section>
+
+          <section class="case-part"><h3>Source code and supporting material</h3><div><p>Supporting artifacts: the screenshot and demo video in part 8. Where the idea came from: My own course project idea. It is not based on a tutorial.</p></div></section>
+        </div>
+      </div>
+      </article>
+      <article class="case-study section case-study-page" id="lms" aria-labelledby="title-lms">
+      <div class="page-width">
+        <a class="back-link" href="#projects">&larr; Back to all projects</a>
+        <p class="module-label">Module 7</p>
+        <h2 id="title-lms">Learning Management System</h2>
+        <p class="intro-text">Object-oriented project. Students join courses, teachers post assignments and grade them. Every rule lives inside a class.</p>
+        <div class="cover cover-lms cover-large">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">OOP</span>
+              <img class="cover-shot" src="assets/shots/lms.jpg" alt="Screenshot of the Learning Management project showing students, courses and assignments" width="1100" height="620" loading="lazy">
+            </div>
+        <p class="note-box">An idea from my Object-Oriented Programming course, rebuilt as a small web app in December 2026.</p>
+        <div class="case-parts">
+
+          <section class="case-part"><h3>Project overview</h3><div><p>A small learning system. Students enrol in courses, teachers post assignments, students submit work and teachers grade it. Rules such as course capacity and maximum marks are checked by the classes.</p></div></section>
+
+          <section class="case-part"><h3>Problem statement</h3><div><p>A course with many students needs one place for enrolment, assignments and grades. Paper and chat groups lose track of who submitted what.</p></div></section>
+
+          <section class="case-part"><h3>Intended users</h3><div><p>Students and teachers in a university course.</p></div></section>
+
+          <section class="case-part"><h3>Objectives and scope</h3><div><ul><li>Model the system with classes</li><li>Keep each rule in one place</li><li>Show a clear error when a rule is broken</li><li>Show each student&#x27;s grades</li></ul></div></section>
+
+          <section class="case-part"><h3>Technologies, tools and methods</h3><div><p>JavaScript classes, inheritance and a Map. I drew a class diagram first.</p></div></section>
+
+          <section class="case-part"><h3>Design and implementation approach</h3><div><p>Person is the parent class. Student and Teacher inherit from it. Course holds its students and assignments. Assignment holds the submissions. Each class checks its own rules.</p></div></section>
+
+          <section class="case-part"><h3>Important features</h3><div><ul><li>Enrolment with a limit of three students per course</li><li>Assignments with maximum marks</li><li>Submission and grading</li><li>Marks above the maximum are rejected</li><li>A report with percentages</li></ul></div></section>
+
+          <section class="case-part" id="lms-video"><h3>Screenshot and demo video</h3><div><video controls playsinline preload="metadata" poster="assets/shots/lms.jpg" width="1100" height="700">
+              <source src="assets/videos/lms.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+            <p class="small-text">Demo video of the Learning Management System. Press play. The words at the bottom of the video describe each step. <a href="assets/videos/lms.mp4">Open the video in its own tab</a>.</p></div></section>
+
+          <section class="case-part"><h3>Challenges and solutions</h3><div><ul><li><b>Problem:</b> Deciding which class should check each rule. <b>What I did:</b> I put each rule in the class that owns the data: capacity in Course, marks in Assignment.</li><li><b>Problem:</b> Stopping a student from submitting twice. <b>What I did:</b> Assignment keeps submissions in a Map by student name, so a second submission replaces the first and says so.</li></ul></div></section>
+
+          <section class="case-part"><h3>Testing and evaluation</h3><div><p>I tried enrolling a fourth student, giving marks above the maximum, submitting for a course the student has not joined, and an empty submission. Each one shows a clear error.</p></div></section>
+
+          <section class="case-part"><h3>Results and known limitations</h3><div><p>All the rule checks work. Limits: no logins, no file uploads, and data is lost on refresh.</p></div></section>
+
+          <section class="case-part"><h3>Lessons learned and future improvements</h3><div><p>Rules inside classes keep the page code simple. Next I would add a database and user accounts.</p></div></section>
+
+          <section class="case-part"><h3>Source code and supporting material</h3><div><p>Supporting artifacts: the screenshot and demo video in part 8. Where the idea came from: My own course project idea. It is not based on a tutorial.</p></div></section>
+        </div>
+      </div>
+      </article>
+      <article class="case-study section case-study-page" id="rental" aria-labelledby="title-rental">
+      <div class="page-width">
+        <a class="back-link" href="#projects">&larr; Back to all projects</a>
+        <p class="module-label">Module 7</p>
+        <h2 id="title-rental">Vehicle Rental System</h2>
+        <p class="intro-text">Programming fundamentals project. Rent cars, bikes and vans with date checks, automatic prices and a discount for long rentals.</p>
+        <div class="cover cover-rental cover-large">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Fundamentals</span>
+              <img class="cover-shot" src="assets/shots/rental.jpg" alt="Screenshot of the Vehicle Rental project showing vehicles, dates and the price" width="1100" height="620" loading="lazy">
+            </div>
+        <p class="note-box">An idea from my Programming Fundamentals course, where we used C++. This is a JavaScript web version, rebuilt in December 2026.</p>
+        <div class="case-parts">
+
+          <section class="case-part"><h3>Project overview</h3><div><p>A rental desk system. Staff choose a vehicle and dates, the system checks that the vehicle is free, works out the price and keeps the booking until the vehicle comes back.</p></div></section>
+
+          <section class="case-part"><h3>Problem statement</h3><div><p>A rental shop that keeps bookings on paper can book one vehicle twice and make mistakes in prices.</p></div></section>
+
+          <section class="case-part"><h3>Intended users</h3><div><p>Staff at a small vehicle rental shop.</p></div></section>
+
+          <section class="case-part"><h3>Objectives and scope</h3><div><ul><li>Stop double booking</li><li>Work out the price automatically</li><li>Give a discount for long rentals</li><li>Track returns</li></ul></div></section>
+
+          <section class="case-part"><h3>Technologies, tools and methods</h3><div><p>C++ was the course language. The app here is in JavaScript, with a parent class and three child classes.</p></div></section>
+
+          <section class="case-part"><h3>Design and implementation approach</h3><div><p>A Vehicle parent class with Car, Bike and Van child classes. Each child sets its own daily rate. The date overlap is checked before a booking is saved.</p></div></section>
+
+          <section class="case-part"><h3>Important features</h3><div><ul><li>Fleet list with live status</li><li>Date overlap check</li><li>10 percent discount from seven days</li><li>Return button</li><li>Clear error messages</li></ul></div></section>
+
+          <section class="case-part" id="rental-video"><h3>Screenshot and demo video</h3><div><video controls playsinline preload="metadata" poster="assets/shots/rental.jpg" width="1100" height="700">
+              <source src="assets/videos/rental.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+            <p class="small-text">Demo video of the Vehicle Rental System. Press play. The words at the bottom of the video describe each step. <a href="assets/videos/rental.mp4">Open the video in its own tab</a>.</p></div></section>
+
+          <section class="case-part"><h3>Challenges and solutions</h3><div><ul><li><b>Problem:</b> Checking if two date ranges overlap. <b>What I did:</b> Two ranges overlap when each one starts before the other ends. I wrote this as one small function and tested it with edge dates.</li><li><b>Problem:</b> Counting rental days correctly. <b>What I did:</b> The first and last day both count, and an end date before the start date is rejected.</li></ul></div></section>
+
+          <section class="case-part"><h3>Testing and evaluation</h3><div><p>I tested back-to-back bookings, overlapping bookings, one-day and seven-day rentals, and wrong dates.</p></div></section>
+
+          <section class="case-part"><h3>Results and known limitations</h3><div><p>Overlaps are blocked and prices match my hand calculations. Limits: no customer records, no payments, and data resets on refresh.</p></div></section>
+
+          <section class="case-part"><h3>Lessons learned and future improvements</h3><div><p>Dates need more care than the main logic. Next I would add customers and a database.</p></div></section>
+
+          <section class="case-part"><h3>Source code and supporting material</h3><div><p>Supporting artifacts: the screenshot and demo video in part 8. Where the idea came from: My own course project idea. It is not based on a tutorial.</p></div></section>
+        </div>
+      </div>
+      </article>
+      <article class="case-study section case-study-page" id="hopehelpers" aria-labelledby="title-hopehelpers">
+      <div class="page-width">
+        <a class="back-link" href="#projects">&larr; Back to all projects</a>
+        <p class="module-label">Module 7</p>
+        <h2 id="title-hopehelpers">Hope Helpers</h2>
+        <p class="intro-text">NGO help app for mobile. A mobile app for an NGO where people can ask for help, volunteers can offer it, and the NGO can see every request in one place.</p>
+        <div class="cover cover-hopehelpers cover-large">
+              <span class="cover-orb cover-orb-one"></span><span class="cover-orb cover-orb-two"></span><span class="cover-orb cover-orb-three"></span>
+              <span class="cover-label">Mobile app</span>
+              <img class="cover-shot" src="assets/shots/hopehelpers.jpg" alt="Three phone screens of the Hope Helpers app: Home, Ask for help and Volunteer" width="1100" height="620" loading="lazy">
+            </div>
+        <p class="note-box">A mobile app project made earlier in my degree. I rewrote its description for this portfolio.</p>
+        <div class="case-parts">
+
+          <section class="case-part"><h3>Project overview</h3><div><p>Hope Helpers is a mobile app for an NGO. People who need help send a short request, volunteers and donors see the requests near them, and the NGO team keeps track of what has been done.</p></div></section>
+
+          <section class="case-part"><h3>Problem statement</h3><div><p>Many NGOs receive requests by phone calls and messages. Requests get lost, two volunteers go to the same person, and nobody can see what is still waiting.</p></div></section>
+
+          <section class="case-part"><h3>Intended users</h3><div><p>People who need help, volunteers and donors, and the NGO team that organises the work.</p></div></section>
+
+          <section class="case-part"><h3>Objectives and scope</h3><div><ul><li>Let a person send a help request in a few taps</li><li>Let volunteers see open requests and offer to help</li><li>Let the NGO team see which requests are new, taken or finished</li><li>Keep the screens simple enough for first-time phone users</li></ul></div></section>
+
+          <section class="case-part"><h3>Technologies, tools and methods</h3><div><p>A mobile app for phones, with a database that stores requests, volunteers and their status.</p></div></section>
+
+          <section class="case-part"><h3>Design and implementation approach</h3><div><p>I started by listing what each kind of user needs to do. Then I planned the screens (Home, Ask for help, Volunteer, My requests) and made the buttons large and the wording short. The database keeps one record for each request and changes its status from New to Taken to Done.</p></div></section>
+
+          <section class="case-part"><h3>Important features</h3><div><ul><li>Home screen with two big buttons: Ask for help and Offer help</li><li>Request form with the type of help and the area</li><li>List of open requests for volunteers</li><li>Request status: New, Taken or Done</li><li>Simple login for volunteers and the NGO team</li></ul></div></section>
+
+          <section class="case-part" id="hopehelpers-video"><h3>Screenshots</h3><div><figure><img src="assets/shots/hopehelpers.jpg" width="1100" height="620" loading="lazy" alt="Three phone screens of the Hope Helpers app: Home, Ask for help and Volunteer"><figcaption>The main screens of the app: Home, Ask for help and Volunteer.</figcaption></figure></div></section>
+
+          <section class="case-part"><h3>Challenges and solutions</h3><div><ul><li><b>Problem:</b> Two volunteers could take the same request. <b>What I did:</b> Once a request is Taken it moves out of the open list, so only one volunteer sees it.</li><li><b>Problem:</b> The first design had too many screens for a new phone user. <b>What I did:</b> I cut it down to four screens and used one clear action on each.</li></ul></div></section>
+
+          <section class="case-part"><h3>Testing and evaluation</h3><div><p>We tried every screen with correct and wrong input, sent a request with empty fields (it shows an error), took the same request twice (it is blocked) and checked the screens on different phone sizes.</p></div></section>
+
+          <section class="case-part"><h3>Results and known limitations</h3><div><p>The main steps work: ask, take, finish. Limits: it has no payments and no phone notifications.</p></div></section>
+
+          <section class="case-part"><h3>Lessons learned and future improvements</h3><div><p>A help app must be simple before it is clever. Next I would add notifications and a map of nearby requests.</p></div></section>
+
+          <section class="case-part"><h3>Source code and supporting material</h3><div><p>Supporting artifacts: the screenshot and demo video in part 8. Where the idea came from: A group project idea for an NGO. It is not based on a tutorial.</p></div></section>
+        </div>
+      </div>
+      </article>
+
+    <!-- Module 8: Career Roadmap -->
+    <section id="roadmap" class="section" aria-labelledby="title-roadmap">
+      <div class="page-width">
+        <p class="module-label">Module 8</p>
+        <h2 id="title-roadmap">Career Roadmap</h2>
+        <div class="two-columns-wide">
+          <div><h3>Where I am now</h3><p>I can build responsive pages with HTML and CSS, I have practised OOP, data structures and databases in my courses, and I am getting better at JavaScript. I have not built a back end yet.</p></div>
+          <div><h3>What I am missing</h3><ul><li>Node.js and APIs</li><li>A real database behind a website</li><li>Git with regular commits</li><li>Automated testing</li><li>React projects</li></ul></div>
+        </div>
+        <h3>Twelve months, four stages</h3>
+        <ol class="roadmap-steps">
+          <li class="roadmap-step">
+            <h3>Foundations</h3>
+            <p class="date-label">December 2026 to January 2027 <span class="progress-tag learning">In Progress</span></p>
+            <ul><li>Build this responsive portfolio with filters, a validated form and five projects <span class="progress-tag applied">Completed</span></li><li>Put the portfolio on GitHub Pages with regular commits <span class="progress-tag learning">In Progress</span></li></ul>
+            <p><b>Resources:</b> MDN Web Docs, freeCodeCamp Responsive Web Design</p>
+            <p><b>Output:</b> A live portfolio and a GitHub repository</p>
+            <p><b>Done when:</b> All 12 modules work and pass my tests at 360, 768 and 1280 px.</p>
+          </li>
+          <li class="roadmap-step">
+            <h3>Applied practice</h3>
+            <p class="date-label">February to April 2027 <span class="progress-tag planned">Planned</span></p>
+            <ul><li>Build a task manager API with Node.js, Express and five endpoints <span class="progress-tag planned">Planned</span></li><li>Save the tasks in a SQL database <span class="progress-tag planned">Planned</span></li></ul>
+            <p><b>Resources:</b> Node.js documentation, The Odin Project (Node path)</p>
+            <p><b>Output:</b> A working API with request and response examples</p>
+            <p><b>Done when:</b> Every endpoint checks its input and returns clear error messages.</p>
+          </li>
+          <li class="roadmap-step">
+            <h3>Portfolio development</h3>
+            <p class="date-label">May to July 2027 <span class="progress-tag planned">Planned</span></p>
+            <ul><li>Rebuild Bab ul Jannah as a full-stack app with user accounts <span class="progress-tag planned">Planned</span></li><li>Write ten automated tests for it <span class="progress-tag planned">Planned</span></li></ul>
+            <p><b>Resources:</b> React documentation, Jest documentation</p>
+            <p><b>Output:</b> A full-stack project with a test report</p>
+            <p><b>Done when:</b> A user can sign up, save progress on the server, and all ten tests pass.</p>
+          </li>
+          <li class="roadmap-step">
+            <h3>Internship preparation</h3>
+            <p class="date-label">August to November 2027 <span class="progress-tag planned">Planned</span></p>
+            <ul><li>Apply for full-stack internships, NetSol Technologies first <span class="progress-tag planned">Planned</span></li><li>Practise five mock interviews <span class="progress-tag planned">Planned</span></li></ul>
+            <p><b>Resources:</b> UMT career office, LinkedIn job posts, interview practice</p>
+            <p><b>Output:</b> Updated resume and applications sent</p>
+            <p><b>Done when:</b> At least ten applications are sent and I can explain every project in an interview.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Module 9: Resume and Professional Profiles -->
+    <section id="resume" class="section" aria-labelledby="title-resume">
+      <div class="page-width">
+        <p class="module-label">Module 9</p>
+        <h2 id="title-resume">Resume and Professional Profiles</h2>
+        <p class="intro-text">BS Computer Science student at UMT, Lahore (expected April 2028), preparing for a full-stack developer internship. Six-week front-end internship at iTitans, internship at Allied Axis, Teaching Assistant for ICT at UMT. Five projects covering databases, object-oriented programming, data structures and app design. Now learning React, Git and Node.js.</p>
+        <ul class="document-list">
+          <li><a class="document-link" href="documents/Faiqa-Azeem-Resume.pdf" download><span><b>Resume</b><br>One page. A short summary of my education, experience, projects and skills.</span><span class="download-label">Download PDF<span class="visually-hidden"> of my resume</span> &darr;</span></a></li>
+          <li><a class="document-link" href="documents/Faiqa-Azeem-CV.pdf" download><span><b>CV</b><br>Two pages. The full detail: education, courses, experience, projects, skills, certificates and career goals.</span><span class="download-label">Download PDF<span class="visually-hidden"> of my cv</span> &darr;</span></a></li>
+          <li><a class="document-link" href="documents/Faiqa-Azeem-Cover-Letter.pdf" download><span><b>Cover letter</b><br>One page. A letter to a hiring manager for a full-stack developer internship.</span><span class="download-label">Download PDF<span class="visually-hidden"> of my cover letter</span> &darr;</span></a></li>
+        </ul>
+        <h3>Professional profiles</h3>
+        <ul class="plain-list">
+          <li><a href="https://www.linkedin.com/in/faiqa-a-0341ab2a1" target="_blank" rel="noopener">LinkedIn: Faiqa Azeem<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="https://github.com/faiqaazeem1" target="_blank" rel="noopener">GitHub: faiqaazeem1<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          <li><a href="mailto:faiqaazeem2627@gmail.com">Email: faiqaazeem2627@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Module 10: Learning Journal -->
+    <section id="journal" class="section" aria-labelledby="title-journal">
+      <div class="page-width">
+        <p class="module-label">Module 10</p>
+        <h2 id="title-journal">Learning Journal</h2>
+        <div class="entries">
+          <article class="journal-entry">
+            <p class="date-label">2026-12-26<br>Forms and web services</p>
+            <div>
+              <h3>Fixing a contact form that would not send</h3>
+              <p><b>What I learned:</b> An email form service needs a one-time activation from the owner&#x27;s inbox. It also works best from a real web address (VS Code Live Server or my GitHub Pages link), not from a page opened by double-click.</p>
+              <p><b>Challenge:</b> On 26 December I filled in my own form and it said &quot;not sent&quot;, even though my code was correct. I did not know if the problem was the service, the internet or my code.</p>
+              <p><b>How I solved it:</b> I kept the honest &quot;not sent&quot; message and added the real reason to the browser console (F12). I tested the three outcomes with fake answers: sent, refused by the service, and no internet. Next I will activate the service from my Gmail and test again on Live Server and on the published link.</p>
+              <p><b>What I would improve:</b> I will write the result of the live test in my Testing Report, and later I want my own server to receive the messages.</p>
+            <pre tabindex='0'><code>catch (error) {
+  console.warn(&quot;Contact form: not sent. Reason:&quot;, error.message);
+}</code></pre>
+            </div>
+          </article>
+          <article class="journal-entry">
+            <p class="date-label">2026-12-20<br>Forms and validation</p>
+            <div>
+              <h3>A contact form that tells the truth</h3>
+              <p><b>What I learned:</b> A form should show an error next to the exact field, keep what the person typed, and only say &quot;sent&quot; when the message was really sent.</p>
+              <p><b>Challenge:</b> My first test message never arrived, but a simple form would still have said &quot;Message sent&quot;.</p>
+              <p><b>How I solved it:</b> I connected the form to the Web3Forms service and only show success when the service replies with success. Otherwise the form says it was not sent and gives a link to email me directly.</p>
+              <p><b>What I would improve:</b> Later I want my own server to receive messages, so I control the whole process.</p>
+            <pre tabindex='0'><code>const sent = response.ok &amp;&amp; data.success === &quot;true&quot;;
+if (!sent) showNotSentMessage();</code></pre>
+            </div>
+          </article>
+          <article class="journal-entry">
+            <p class="date-label">2026-12-19<br>Accessibility</p>
+            <div>
+              <h3>Choosing colours I could prove were readable</h3>
+              <p><b>What I learned:</b> Colour contrast can be measured. WCAG asks for at least 4.5 to 1 for normal text.</p>
+              <p><b>Challenge:</b> I liked a soft brown, but I did not know if people with weak eyesight could read text on it.</p>
+              <p><b>How I solved it:</b> I checked the contrast of every text colour on every background before using it, and made the light backgrounds a little lighter where the grey text was too weak.</p>
+              <p><b>What I would improve:</b> Next time I will also test on a phone outdoors in bright light.</p>
+            <pre tabindex='0'><code>Dark brown text #2B2118 on beige #F8F1E7 = about 14 to 1</code></pre>
+            </div>
+          </article>
+          <article class="journal-entry">
+            <p class="date-label">2026-12-10<br>Project planning</p>
+            <div>
+              <h3>Rebuilding old projects without the old files</h3>
+              <p><b>What I learned:</b> Writing the problem first makes the design easier than starting with code.</p>
+              <p><b>Challenge:</b> I did not have the original files of my course projects, but I needed evidence of my work.</p>
+              <p><b>How I solved it:</b> I rebuilt them as small web apps and studied each one so I can explain it. I marked each one as rebuilt, with the real date.</p>
+              <p><b>What I would improve:</b> From now on I will keep every project in GitHub while I work.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 11: Contact -->
+    <section id="contact" class="section dark-section" aria-labelledby="title-contact">
+      <div class="page-width two-columns">
+        <div>
+          <p class="module-label">Module 11</p>
+        <h2 id="title-contact">Contact</h2>
+          <p>The quickest way to reach me is email.</p>
+          <p class="contact-email"><a href="mailto:faiqaazeem2627@gmail.com">faiqaazeem2627@gmail.com</a></p>
+          <p><a href="https://www.linkedin.com/in/faiqa-a-0341ab2a1" target="_blank" rel="noopener">LinkedIn: Faiqa Azeem<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+          <p><a href="https://github.com/faiqaazeem1" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+          <h3>How your information is handled</h3>
+          <p>The name, email, subject and message you write are sent to my email through the Web3Forms service, only so that I can reply to you. This website does not save them anywhere else.</p>
+        </div>
+        <form id="contact-form" class="project-card" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" aria-describedby="error-name">
+          <p class="field-error" id="error-name"></p>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="error-email">
+          <p class="field-error" id="error-email"></p>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" aria-describedby="error-subject">
+          <p class="field-error" id="error-subject"></p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="error-message"></textarea>
+          <p class="field-error" id="error-message"></p>
+          <input class="honeypot" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button button-primary" type="submit" id="send-button">Send message</button>
+          <div id="form-result" role="status" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Module 12: Navigation and Site Utilities -->
+  <footer class="site-footer">
+    <div class="page-width footer-grid">
+      <div>
+        <p class="footer-name">Faiqa Azeem</p>
+        <p>Aspiring Full-Stack Developer, Lahore, Pakistan</p>
+        <p class="muted-text small-text">&copy; 2026 Faiqa Azeem. All content and design are my own work. Fonts: Bricolage Grotesque and IBM Plex (Google Fonts, Open Font License).</p>
+      </div>
+      <ul class="plain-list">
+        <li><a href="mailto:faiqaazeem2627@gmail.com">faiqaazeem2627@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/faiqa-a-0341ab2a1" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="https://github.com/faiqaazeem1" target="_blank" rel="noopener">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li><a href="documents/Faiqa-Azeem-Resume.pdf" download>Resume (PDF)</a></li>
+        <li><a href="documents/Faiqa-Azeem-Cover-Letter.pdf" download>Cover letter (PDF)</a></li>
+      </ul>
+      <div>
+        <p class="small-text">All modules</p>
+        <ol class="footer-module-list small-text">
+          <li><a href="#home">Home and Professional Identity</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#pathway">Career Pathway</a></li>
+          <li><a href="#skills">Skills and Competencies</a></li>
+          <li><a href="#education">Education and Learning Achievements</a></li>
+          <li><a href="#projects">Project Gallery</a></li>
+          <li><a href="#projects">Project Case Studies</a></li>
+          <li><a href="#roadmap">Career Roadmap</a></li>
+          <li><a href="#resume">Resume and Professional Profiles</a></li>
+          <li><a href="#journal">Learning Journal</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#top">Navigation and Site Utilities</a></li>
+        </ol>
+      </div>
+    </div>
+  </footer>
+  <nav aria-label="Back to top"><a class="back-to-top" href="#top" aria-label="Back to top">&uarr;</a></nav>
+</body>
+</html>
